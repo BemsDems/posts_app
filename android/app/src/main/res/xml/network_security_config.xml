@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Network security config for release builds.
+  - Only HTTPS traffic is allowed (cleartextTrafficPermitted="false")
+  - Trust only system CAs (default behavior, no custom CAs needed)
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>
